@@ -1,0 +1,19 @@
+server:
+  port: 8080
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: file-upload-exception-handling
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 1MB
+      max-request-size: 1MB
+
+file:
+  upload-dir: F:/rikkei/tsubasa/images
+  max-size-bytes: 5242880 # 5MB in bytes
+  allowed-extensions: jpg,jpeg,png,gif,webp,pdf,docx,xlsx,txt
+  allowed-content-types: image/jpeg,image/png,image/gif,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,text/plain
